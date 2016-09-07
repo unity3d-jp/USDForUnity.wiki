@@ -1,5 +1,5 @@
 # Todo
-- [ ] CreateStage() 失敗でクラッシュするのをなんとかする
+- [x] CreateStage() 失敗でクラッシュするのをなんとかする
 - [ ] composition 対応
  - [ ] Mesh のインスタンシング
 - [ ] variant 対応
