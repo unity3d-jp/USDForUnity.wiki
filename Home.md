@@ -5,3 +5,7 @@
 - [ ] variant 対応
 - [ ] vertex buffer 直接更新 (Unity 5.5 or higher)
 - [ ] OpenSubdiv
+- Platform Support
+ - [ ] PS4
+ - [ ] Android
+ - [ ] Mac
