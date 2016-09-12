@@ -1,10 +1,17 @@
 # Todo
 - [x] CreateStage() 失敗でクラッシュするのをなんとかする
-- [ ] composition 対応
- - [ ] Mesh のインスタンシング
+- [x] Exporter: MeshRenderer はデフォルトで constant mesh
+- [x] Exporter: SkinnedMeshRenderer はデフォルトで homogenous mesh
+- Importer: 不要な update 避ける
+ - [x] constant mesh
+ - [x] homogenous mesh
+ - [ ] startFrame - endFrame 外の更新除去
+- [ ] Exporter: Stage にstartFrame とendFrame
+- [ ] Exporter: composition 対応
+- [ ] Importer: Mesh のインスタンシング
 - [ ] variant 対応
-- [ ] vertex buffer 直接更新 (Unity 5.5 or higher)
-- [ ] OpenSubdiv
+- [ ] Importer: vertex buffer 直接更新 (Unity 5.5 or higher)
+- [ ] Importer: OpenSubdiv
 - Platform Support
  - [ ] PS4
  - [ ] Android
