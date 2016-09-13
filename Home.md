@@ -1,9 +1,11 @@
 # Todo
-- [x] async update
 - [x] USD がコンパイル時の決め打ち絶対パスから plugins 読みに行くのをなんとかする
 - [x] CreateStage() 失敗でクラッシュするのをなんとかする
 - [x] Exporter: MeshRenderer はデフォルトで constant mesh
 - [x] Exporter: SkinnedMeshRenderer はデフォルトで homogenous mesh
+- async update
+ - [x] importer
+ - [x] exporter
 - Importer: 不要な update 避ける
  - [x] constant mesh
  - [x] homogenous mesh
