@@ -10,11 +10,12 @@
  - [x] constant mesh
  - [x] homogenous mesh
  - [ ] startFrame - endFrame 外の更新除去
+- [x] Importer: vertex buffer 直接更新 (Unity 5.5 or higher)
 - [ ] Exporter: Stage にstartFrame とendFrame
+- [ ] Exporter: half option for normal and UV
 - [ ] Exporter: composition 対応
 - [ ] Importer: Mesh のインスタンシング
 - [ ] variant 対応
-- [ ] Importer: vertex buffer 直接更新 (Unity 5.5 or higher)
 - [ ] Importer: OpenSubdiv
 - Platform Support
  - [ ] PS4
