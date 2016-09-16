@@ -1,8 +1,4 @@
 # Todo
-- [x] USD がコンパイル時の決め打ち絶対パスから plugins 読みに行くのをなんとかする
-- [x] CreateStage() 失敗でクラッシュするのをなんとかする
-- [x] Exporter: MeshRenderer はデフォルトで constant mesh
-- [x] Exporter: SkinnedMeshRenderer はデフォルトで homogenous mesh
 - async update
  - [x] importer
  - [x] exporter
@@ -11,12 +7,17 @@
  - [x] homogenous mesh
  - [ ] startFrame - endFrame 外の更新除去
 - [x] Importer: vertex buffer 直接更新 (Unity 5.5 or higher)
+- [ ] Importer: Alembic plugin 動くようにする
+- [ ] Importer: interpolation の SIMD 化
 - [ ] Exporter: Stage にstartFrame とendFrame
-- [ ] Exporter: half option for normal and UV
-- [ ] Exporter: composition 対応
-- [ ] Importer: Mesh のインスタンシング
-- [ ] variant 対応
+- [ ] Exporter: half option for normal & UV
+- [ ] Exporter: Mesh の reference 対応
+- [ ] Importer: Mesh の reference 対応
+- [ ] Importer: variant 対応
 - [ ] Importer: OpenSubdiv
+- [ ] Python 依存除去
+- [ ] TBB 依存対処
+ - fake TBB を用意するのがたぶん今取れる現実的な対策
 - Platform Support
  - [ ] PS4
  - [ ] Android
