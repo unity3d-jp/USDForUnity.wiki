@@ -5,20 +5,21 @@
 - Importer: 不要な update 避ける
  - [x] constant mesh
  - [x] homogenous mesh
- - [ ] startFrame - endFrame 外の更新除去
+ - [x] startFrame - endFrame 外の更新除去
 - [x] Importer: vertex buffer 直接更新 (Unity 5.5 or higher)
-- [ ] Importer: Alembic plugin 動くようにする
-- [ ] Importer: interpolation の SIMD 化
+- [x] Importer: Alembic plugin 動くようにする
+- [x] Importer: interpolation の SIMD 化
+- [ ] Importer: Mesh の split
 - [ ] Exporter: Stage にstartFrame とendFrame
 - [ ] Exporter: half option for normal & UV
 - [ ] Exporter: Mesh の reference 対応
 - [ ] Importer: Mesh の reference 対応
 - [ ] Importer: variant 対応
 - [ ] Importer: OpenSubdiv
-- [ ] Python 依存除去
-- [ ] TBB 依存対処
+- [ ] USD: Python 依存除去
+- [ ] USD: TBB 依存対処
  - fake TBB を用意するのがたぶん今取れる現実的な対策
-- Platform Support
+- USD: Platform Support
  - [ ] PS4
  - [ ] Android
  - [ ] Mac
