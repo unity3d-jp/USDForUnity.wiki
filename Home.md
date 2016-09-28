@@ -2,8 +2,8 @@
 
 ## Importer
 - [x] direct vertex buffer update (Unity 5.5 or higher)
-- [c] recalculatre normals
-- [c] recalculatre bounds
+- [x] recalculatre normals
+- [x] recalculatre bounds
 - [ ] Mesh split
 - [ ] support USD Reference
 - [ ] support USD variant
