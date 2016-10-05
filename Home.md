@@ -19,6 +19,7 @@
 - [x] SIMDify interpolation (ISPC)
  - [ ] implement in C++ and send PR
 - [x] reduce malloc() & free()
+- [ ] caching
 - [ ] remove dependency for Python
 - [ ] remove dependency for TBB
 - Platform Support
