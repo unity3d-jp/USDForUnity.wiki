@@ -10,9 +10,11 @@
 - [ ] support OpenSubdiv
 
 ## Exporter
-- [ ] startFrame & endFrame for Stage
-- [ ] half option for Mesh normals & UVs
 - [ ] support USD reference for Meshes
+- [ ] half option for Mesh normals & UVs
+- unity specific schema
+ - [ ] collision
+ - [ ] light
 
 ## USD
 - [x] Alembic plugin for Windows
