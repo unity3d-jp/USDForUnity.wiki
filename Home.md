@@ -7,6 +7,7 @@
 - [ ] Mesh split
 - [ ] support USD Reference
 - [ ] support USD variant
+- [ ] support image
 - [ ] support OpenSubdiv
 
 ## Exporter
