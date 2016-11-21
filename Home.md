@@ -4,27 +4,27 @@
 - [x] direct vertex buffer update (Unity 5.5 or higher)
 - [x] recalculatre normals
 - [x] recalculatre bounds
-- [ ] Mesh split
-- [ ] support USD Reference
+- [x] Mesh split
+- [ ] support USD instance
 - [ ] support USD variant
-- [ ] support image
+- [ ] support USD payload
 - [ ] support OpenSubdiv
 
 ## Exporter
-- [ ] support USD reference for Meshes
+- [ ] shared mesh data by USD instance
 - [ ] half option for Mesh normals & UVs
 - unity specific schema
  - [ ] collision
  - [ ] light
+ - [ ] material
 
 ## USD
 - [x] Alembic plugin for Windows
 - [x] SIMDify interpolation (ISPC)
  - [ ] implement in C++ and send PR
 - [x] reduce malloc() & free()
-- [ ] caching
+- [x] caching
 - [ ] remove dependency for Python
-- [ ] remove dependency for TBB
 - Platform Support
  - [ ] PS4
  - [ ] Android
