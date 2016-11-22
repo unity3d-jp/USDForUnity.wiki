@@ -8,7 +8,7 @@
 - [ ] support USD instance
 - [ ] support USD variant
 - [ ] support USD payload
-- [ ] convert to intermediate data format (just like FBX importer do)
+- [ ] convert to prefab with intermediate data format (just like FBX importer do)
 - [ ] import referencing assets
  - [ ] images as textures
  - [ ] fbx as prefabs
