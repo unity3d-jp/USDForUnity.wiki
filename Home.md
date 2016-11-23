@@ -8,11 +8,11 @@
 - [ ] support USD instance
 - [ ] support USD variant
 - [x] support USD payload
+- [ ] import referencing assets (images as textures, fbx as prefabs)
 - convert to prefab (just like FBX importer do)
  - [ ] convert Xform animation to animation asset
- - [ ] convert vertex cache animation to custom intermediate data format
-- [ ] import referencing assets (images as textures, fbx as prefabs)
-- [ ] support OpenSubdiv
+ - [ ] convert vertex cache to custom intermediate data format
+- [ ] support OpenSubdiv renderer
 
 ## Exporter
 - [ ] shared mesh data by USD instance
