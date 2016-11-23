@@ -7,7 +7,7 @@
 - [x] Mesh split
 - [ ] support USD instance
 - [ ] support USD variant
-- [ ] support USD payload
+- [x] support USD payload
 - [ ] convert to prefab with intermediate data format (just like FBX importer do)
 - [ ] import referencing assets
  - [ ] images as textures
