@@ -5,8 +5,8 @@
 - [x] recalculatre normals
 - [x] recalculatre bounds
 - [x] Mesh split
-- [ ] support USD instance
-- [ ] support USD variant
+- [x] support USD instance
+- [x] support USD variant
 - [x] support USD payload
 - [ ] import referencing assets (images as textures, fbx as prefabs)
 - convert to prefab (just like FBX importer do)
@@ -15,12 +15,12 @@
 - [ ] support OpenSubdiv renderer
 
 ## Exporter
-- [ ] shared mesh data by USD instance
-- [ ] half option for Mesh normals & UVs
+- [ ] share mesh data (USD instance)
+- [ ] float -> half option for Mesh normals & UVs
 - unity specific schema
+ - [ ] material
  - [ ] collision
  - [ ] light
- - [ ] material
 
 ## USD
 - [x] Alembic plugin for Windows
