@@ -8,6 +8,7 @@
 - [x] support USD instance
 - [x] support USD variant
 - [x] support USD payload
+- [ ] mesh tangent
 - [ ] import referencing assets (images as textures, fbx as prefabs)
 - convert to prefab (just like FBX importer do)
  - [ ] convert Xform animation to animation asset
@@ -15,7 +16,8 @@
 - [ ] support OpenSubdiv renderer
 
 ## Exporter
-- [ ] share mesh data (USD instance)
+- [ ] mesh tangent
+- [ ] instancing mesh data
 - [ ] float -> half option for Mesh normals & UVs
 - unity specific schema
  - [ ] material
