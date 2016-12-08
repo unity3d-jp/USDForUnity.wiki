@@ -16,6 +16,7 @@
 - [ ] support bone + weight for Mesh (when USD's mesh schema support it)
 - [ ] support material (when USD support material schema)
 - [ ] support subdivision (with OpenSubdiv)
+- [ ] support point instancer
 - [ ] support shape schema (Cube, Sphere, Cone, etc)
 
 ## Exporter
