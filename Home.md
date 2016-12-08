@@ -13,7 +13,8 @@
 - convert to prefab (just like FBX importer do)
  - [ ] convert Xform animation to animation asset
  - [ ] convert vertex cache to custom intermediate data format
-- [ ] support bone + weight for Mesh (when USD's Mesh support it)
+- [ ] support bone + weight for Mesh (when USD's mesh schema support it)
+- [ ] support material (when USD support material schema)
 - [ ] support subdivision (with OpenSubdiv)
 - [ ] support shape schemas (Cube, Sphere, Cone, etc)
 
