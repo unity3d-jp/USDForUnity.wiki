@@ -16,16 +16,15 @@
 - [ ] support bone + weight for Mesh (when USD's mesh schema support it)
 - [ ] support material (when USD support material schema)
 - [ ] support subdivision (with OpenSubdiv)
-- [ ] support shape schemas (Cube, Sphere, Cone, etc)
+- [ ] support shape schema (Cube, Sphere, Cone, etc)
 
 ## Exporter
 - [ ] mesh tangent
 - [ ] instancing mesh data
 - [ ] float -> half option for Mesh normals & UVs
-- unity specific schema
- - [ ] material
- - [ ] collision
- - [ ] light
+- [ ] mesh bone + weight (when USD's mesh schema support it)
+- [ ] material (when USD support material schema)
+- [ ] light (custom schema?)
 
 ## USD
 - [x] Alembic plugin for Windows
