@@ -10,9 +10,9 @@
 - [x] support USD payload
 - [x] mesh tangent
 - [ ] import referencing assets (images as textures, fbx as prefabs)
-- convert to prefab (just like FBX importer do)
+- pre-convert import pileline (just like built-in FBX importer do)
  - [ ] convert Xform animation to animation asset
- - [ ] convert vertex cache to custom intermediate data format
+ - [ ] convert vertex cache to custom container
 - [x] support bone + weight for Mesh (with custom attributes)
   - [ ] adapt to built-in attributes when USD support it
 - [ ] support material (when USD support material schema)
