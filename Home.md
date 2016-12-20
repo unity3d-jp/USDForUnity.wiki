@@ -9,6 +9,7 @@
 - [x] support USD variant
 - [x] support USD payload
 - [x] mesh tangent
+- [ ] pre-compute normals & tangents
 - [ ] import referencing assets (images as textures, fbx as prefabs)
 - pre-convert import pileline (just like built-in FBX importer do)
  - [ ] convert Xform animation to animation asset
