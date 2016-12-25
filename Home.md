@@ -9,9 +9,9 @@
 - [x] support USD variant
 - [x] support USD payload
 - [x] mesh tangent
-- [ ] pre-compute normals & tangents
+- [x] pre-compute normals & tangents
 - [ ] import referencing assets (images as textures, fbx as prefabs)
-- pre-convert import pileline (just like built-in FBX importer do)
+- convert instead of direct USD file stream (just like built-in FBX importer do)
  - [ ] convert Xform animation to animation asset
  - [ ] convert vertex cache to custom container
 - [x] support bone + weight for Mesh (with custom attributes)
@@ -22,7 +22,7 @@
 - [ ] support shape schema (Cube, Sphere, Cone, etc)
 
 ## Exporter
-- [ ] mesh tangent
+- [x] mesh tangent
 - [ ] instancing mesh data
 - [ ] float -> half option for Mesh normals & UVs
 - [x] mesh bone + weight (with custom attributes)
